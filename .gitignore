@@ -1,1 +1,18 @@
+# Vivado
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.bit
+*.dcp
 
+# Simulation
+xsim.dir/
+*.wdb
+*.pb
+*.vcd
