@@ -5,7 +5,7 @@ Digilent Basys 3 FPGA board, with VGA output.
 
 ## Status
 
-- [ ] ALU
+- [X] ALU
 - [ ] Register file
 - [ ] Immediate generator and decoder
 - [ ] Single-cycle processor in simulation
